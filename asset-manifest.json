@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-login-app/static/css/main.e6c13ad2.css",
+    "main.js": "/react-login-app/static/js/main.6f7e1d4d.js",
+    "static/js/453.96453769.chunk.js": "/react-login-app/static/js/453.96453769.chunk.js",
+    "index.html": "/react-login-app/index.html",
+    "main.e6c13ad2.css.map": "/react-login-app/static/css/main.e6c13ad2.css.map",
+    "main.6f7e1d4d.js.map": "/react-login-app/static/js/main.6f7e1d4d.js.map",
+    "453.96453769.chunk.js.map": "/react-login-app/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.6f7e1d4d.js"
+  ]
+}
